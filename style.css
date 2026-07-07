@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+body{
+    background-color: blanchedalmond
+
+}
+header{
+    background-color: pink;
+    padding: 20px;
+
+}
+header img{
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;
+    
+    
+    
+}
+header ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+}
+header ul a{
+    text-decoration: none;
+    color: #3A322d;
+
+}
+.fv .item h1{
+    font-size: 30px;
+    color: orange;
+}
+.fv .items{
+    display: flex;
+    margin: 20px;
+    gap: 20px;
+}
+.fv .item p{
+    color: deeppink;
+
+}
+.about-01 h2{
+
+    text-align: center;
+    color: blueviolet;
+
+}
+
+.about-01 .items {
+    display: flex;
+    text-align: center;
+    margin: 20px;
+    gap: 50px;
+    flex-wrap: wrap;
+    color: #3A322d;
+
+
+}
+
+div{    
+    text-align: center;
+
+
+}
+
+
+
+.about-03 .items h2{
+    text-align: center;
+    color: blueviolet;
+
+}
+.about-03 .items{
+    display: flex;
+    margin: 20px auto;
+    text-align: center;
+    justify-content: center;
+
+}
+
+footer{
+    background-color: pink;
+}
+
+footer a{ 
+    background-color: deeppink;
+    padding: 20px 60px;
+    display: block;
+    border: 5px solid white;
+    border-radius: 100px;
+    color: black;
+    text-decoration: none;
+    margin: 40px auto 60px auto;
+    width: fit-content;
+    justify-content: center;
+}
+
+footer a:hover{
+    background-color: plum;
+}
+
+footer small{
+    display: block;      
+    text-align: center;
+}
+
